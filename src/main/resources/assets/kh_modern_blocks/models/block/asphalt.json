@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "kh_modern_blocks:block/asphalt"
+  }
+}
